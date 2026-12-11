@@ -9,7 +9,7 @@ sessions across 7 passive captures. Node B ran the same image (Stage 10c, ELF
 Run `python3 tools/attach_sessions.py <capture.jsonl>…` to regenerate the
 per-session table (captures come from `tools/capture_attach.py <out.jsonl>
 [minutes]`). The captures and tables themselves are kept outside the repo, in
-`~/Downloads/jk-ble-tunnel-local/20260926-cold-warm/`. All times are host receipt times in
+`~/Developer/jk-ble-tunnel-local/20260926-cold-warm/`. All times are host receipt times in
 seconds after B saw the phone connect.
 
 ## The rule

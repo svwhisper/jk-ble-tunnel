@@ -33,7 +33,7 @@ a cold attach (at best it sometimes helps on a warm, streaming link).
 **Testing:** `tools/capture_attach.py <out.jsonl> [minutes]` (passive: A UDP
 :3766, B USB console, MQTT) and `tools/attach_sessions.py <capture.jsonl>`
 (one row per phone session: A connect, cached burst, first live device-info).
-Captures live outside the repo in `~/Downloads/jk-ble-tunnel-local/`. For
+Captures live outside the repo in `~/Developer/jk-ble-tunnel-local/`. For
 advertised names, trust an over-the-air survey (app_probe board, key `s`),
 not the phone's list. Protocol that works: owner does cold (bank idle > 2 min)
 and warm (reopen < 20 s) attaches per bank, read-only.
